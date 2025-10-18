@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Job Portal",
+  "description": "A modern job portal where companies can post jobs and students can apply. Features AI-powered resume analysis using the Gemini API to provide feedback and scoring, helping students improve their applications.",
+  "requestFramePermissions": []
+}
